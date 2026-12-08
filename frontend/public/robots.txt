@@ -3,4 +3,4 @@ Allow: /
 Disallow: /app
 Disallow: /callback
 
-Sitemap: https://derivbot.app/sitemap.xml
+Sitemap: https://www.tradenexus.app/sitemap.xml

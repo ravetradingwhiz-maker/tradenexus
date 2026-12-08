@@ -6,7 +6,7 @@
  */
 export const brandConfig = {
     brand_name: 'TradeNexus',
-    brand_domain: 'https://derivbot.app',
+    brand_domain: 'https://www.tradenexus.app',
     platform: {
         name: 'TradeNexus',
         // OAuth 2.0 (PKCE) authorization server — production only.

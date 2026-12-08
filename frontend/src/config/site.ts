@@ -6,8 +6,8 @@ export const SITE = {
     name: 'TradeNexus',
     tagline: 'Automated Deriv trading, in black and white.',
     /** Canonical origin (no trailing slash). Overridable at build time. */
-    url: (process.env.SITE_URL || 'https://derivbot.app').replace(/\/$/, ''),
-    supportEmail: 'support@derivbot.app',
+    url: (process.env.SITE_URL || 'https://www.tradenexus.app').replace(/\/$/, ''),
+    supportEmail: 'support@tradenexus.app',
     bots: {
         basic: 'Nexus Bot Basic',
         recovery: 'Nexus Bot Recovery',
